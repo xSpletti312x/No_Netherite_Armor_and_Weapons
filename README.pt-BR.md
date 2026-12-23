@@ -12,7 +12,7 @@ Os datapacks e o plugin desativam as receitas de ferraria da armadura de netheri
 
 Os datapacks específicos por versão estão em [Datapacks](Datapacks). Cada pasta de versão contém os arquivos do datapack e um ZIP correspondente àquela faixa de versões. Escolha a faixa compatível com sua versão do Minecraft e coloque o ZIP na pasta datapacks do seu mundo. Depois execute /reload ou reinicie o servidor.
 
-Há datapacks para Minecraft da versão 1.16 até a 26.3. Cada pasta inclui seu próprio arquivo pack.mcmeta e a estrutura de receitas adequada àquela faixa de versões.
+Há datapacks para Minecraft da versão 1.16 até a 26.4.1. Cada pasta inclui seu próprio arquivo pack.mcmeta e a estrutura de receitas adequada àquela faixa de versões.
 
 ## Mods
 
@@ -24,7 +24,7 @@ O código-fonte do plugin está em [Plugin](Plugin). Ele é voltado à API Bukki
 
 ## Status dos testes
 
-Todas as versões dos datapacks incluídas neste repositório foram testadas. O plugin foi testado no Bukkit, Spigot, Paper e Folia 26.3. O mod para Fabric foi testado no Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1 e 26.3. Fabric API é necessária. Estes testes cobrem Fabric; outros loaders não foram testados.
+Os datapacks até a versão 26.3 foram testados; 26.4–26.4.1 ainda não foi testado no Minecraft. O plugin foi testado no Bukkit, Spigot, Paper e Folia 26.3. O mod para Fabric foi testado no Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1 e 26.3. Fabric API é necessária. Estes testes cobrem Fabric; outros loaders não foram testados.
 
 ### Compilação
 

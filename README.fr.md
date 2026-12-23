@@ -12,7 +12,7 @@ Les datapacks et le plugin désactivent les recettes de forge de l’armure en N
 
 Les datapacks spécifiques à chaque version se trouvent dans [Datapacks](Datapacks). Chaque dossier de version contient les fichiers du datapack et une archive ZIP correspondant à cette plage de versions. Choisissez la plage de versions correspondant à votre version de Minecraft et placez l’archive dans le dossier datapacks de votre monde. Exécutez /reload ou redémarrez le serveur.
 
-Les versions disponibles vont de Minecraft 1.16 à 26.3. Chaque dossier contient son propre fichier pack.mcmeta et l’arborescence de recettes adaptée à cette plage de versions.
+Les versions disponibles vont de Minecraft 1.16 à 26.4.1. Chaque dossier contient son propre fichier pack.mcmeta et l’arborescence de recettes adaptée à cette plage de versions.
 
 ## Mods
 
@@ -24,7 +24,7 @@ Le code source du plugin se trouve dans [Plugin](Plugin). Il cible l’API Bukki
 
 ## État des tests
 
-Toutes les versions de datapacks de ce dépôt ont été testées. Le plugin a été testé sur Bukkit, Spigot, Paper et Folia 26.3. Le mod Fabric a été testé avec Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1 et 26.3. Fabric API est nécessaire. Ces tests concernent Fabric ; les autres loaders n’ont pas été testés.
+Les datapacks jusqu’à 26.3 ont été testés ; 26.4–26.4.1 n’a pas encore été testé dans Minecraft. Le plugin a été testé sur Bukkit, Spigot, Paper et Folia 26.3. Le mod Fabric a été testé avec Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1 et 26.3. Fabric API est nécessaire. Ces tests concernent Fabric ; les autres loaders n’ont pas été testés.
 
 ### Compilation
 

@@ -16,7 +16,7 @@ Use only one implementation (datapack, mod, or plugin) for a given world/server 
 
 Version-specific datapacks and source files are in [Datapacks](Datapacks). Each `Datapack-<version>` folder contains the pack files and a ZIP named `no_netherite_armor_and_weapons-Datapack-<version>.zip`.
 
-Choose the version range matching the Minecraft version, then place the ZIP—without extracting it—in the world's `datapacks` directory. Run `/reload` or restart the server. The repository contains versions from Minecraft 1.16 through 26.3, with version-appropriate `pack.mcmeta` files and recipe directory layouts.
+Choose the version range matching the Minecraft version, then place the ZIP—without extracting it—in the world's `datapacks` directory. Run `/reload` or restart the server. The repository contains versions from Minecraft 1.16 through 26.4.1, with version-appropriate `pack.mcmeta` files and recipe directory layouts.
 
 ## Mods
 
@@ -36,7 +36,7 @@ The resulting JAR is created at `Plugin/target/No_Netherite_Armor_And_Weapons-1.
 
 ## Testing status
 
-All datapack versions published in this repository have been tested.
+Datapack versions through 26.3 have been tested; 26.4–26.4.1 has not yet been tested in Minecraft.
 
 The Fabric mod has been tested on Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1, and 26.3. Fabric API is required. Other mod-loader versions have not been tested.
 

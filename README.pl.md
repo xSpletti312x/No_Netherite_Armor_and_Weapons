@@ -12,7 +12,7 @@ Datapacki i plugin wyłączają receptury kowalskie dla netherytowej zbroi, topo
 
 Datapacki dla poszczególnych wersji znajdują się w [Datapacks](Datapacks). Każdy folder wersji zawiera pliki datapacka i archiwum ZIP dla danego zakresu wersji. Wybierz zakres zgodny z wersją Minecrafta i umieść ZIP w folderze datapacks swojego świata. Następnie wykonaj /reload lub uruchom ponownie serwer.
 
-Datapacki są dostępne dla Minecrafta od wersji 1.16 do 26.3. Każdy folder zawiera własny plik pack.mcmeta oraz układ folderów receptur odpowiedni dla danego zakresu wersji.
+Datapacki są dostępne dla Minecrafta od wersji 1.16 do 26.4.1. Każdy folder zawiera własny plik pack.mcmeta oraz układ folderów receptur odpowiedni dla danego zakresu wersji.
 
 ## Mody
 
@@ -24,7 +24,7 @@ Kod źródłowy pluginu znajduje się w [Plugin](Plugin). Plugin korzysta z Bukk
 
 ## Status testów
 
-Wszystkie wersje datapacków znajdujące się w tym repozytorium zostały przetestowane. Plugin był testowany na Bukkit, Spigot, Paper i Folia 26.3. Mod Fabric został przetestowany z Minecraftem 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1 i 26.3. Wymagane jest Fabric API. Wyniki dotyczą Fabric; inne loadery nie były testowane.
+Datapacki do wersji 26.3 zostały przetestowane; 26.4–26.4.1 nie został jeszcze przetestowany w Minecraft. Plugin był testowany na Bukkit, Spigot, Paper i Folia 26.3. Mod Fabric został przetestowany z Minecraftem 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1 i 26.3. Wymagane jest Fabric API. Wyniki dotyczą Fabric; inne loadery nie były testowane.
 
 ### Budowanie
 
