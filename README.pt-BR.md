@@ -1,4 +1,4 @@
-# No Netherite Armor and Weapons
+# DiamondSMP
 
 [English](README.md) | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Deutsch](README.de.md) | [Polski](README.pl.md) | [Português (Brasil)](README.pt-BR.md) | [Русский](README.ru.md) | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
@@ -24,7 +24,7 @@ O código-fonte do plugin está em [Plugin](Plugin). Ele é voltado à API Bukki
 
 ## Status dos testes
 
-Os datapacks até a versão 26.4 foram testados. O datapack corrigido para 26.4.1 está disponível em beta; ainda falta um teste separado no jogo. O plugin foi testado no Bukkit, Spigot, Paper e Folia 26.3. O mod para Fabric foi testado no Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1, 26.3 e 26.4. O Minecraft 26.4.1 ainda não foi testado separadamente no jogo. Fabric API é necessária. Estes testes cobrem Fabric; outros loaders não foram testados.
+Os datapacks até a versão 26.4.1 foram testados. O datapack corrigido está disponível como versão estável para 26.4 e 26.4.1. O plugin foi testado no Bukkit, Spigot, Paper e Folia 26.3. O mod para Fabric foi testado no Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1, 26.3, 26.4 e 26.4.1. Fabric API é necessária. Estes testes cobrem Fabric; outros loaders não foram testados.
 
 ### Compilação
 

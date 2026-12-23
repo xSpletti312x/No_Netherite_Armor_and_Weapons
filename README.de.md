@@ -1,4 +1,4 @@
-# No Netherite Armor and Weapons
+# DiamondSMP
 
 [English](README.md) | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Deutsch](README.de.md) | [Polski](README.pl.md) | [Português (Brasil)](README.pt-BR.md) | [Русский](README.ru.md) | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
@@ -36,9 +36,9 @@ Die fertige JAR wird unter `Plugin/target/No_Netherite_Armor_And_Weapons-1.0.0.j
 
 ## Teststatus
 
-Datapack-Versionen bis 26.4 wurden getestet. Das korrigierte Datapack für 26.4.1 ist als Beta verfügbar; ein separater Praxistest steht noch aus.
+Datapack-Versionen bis 26.4.1 wurden getestet. Das korrigierte Datapack ist für 26.4 und 26.4.1 als Release verfügbar.
 
-Die Fabric-Mod wurde mit Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1, 26.3 und 26.4 getestet. Ein separater Praxistest für Minecraft 26.4.1 steht noch aus. Fabric API wird benötigt. Andere Mod-Loader wurden nicht getestet.
+Die Fabric-Mod wurde mit Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1, 26.3, 26.4 und 26.4.1 getestet. Fabric API wird benötigt. Andere Mod-Loader wurden nicht getestet.
 
 Das Plugin wurde auf Bukkit, Spigot, Paper und Folia 26.3 getestet.
 

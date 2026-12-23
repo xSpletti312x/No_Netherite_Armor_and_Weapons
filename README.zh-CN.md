@@ -1,4 +1,4 @@
-# No Netherite Armor and Weapons
+# DiamondSMP
 
 [English](README.md) | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Deutsch](README.de.md) | [Polski](README.pl.md) | [Português (Brasil)](README.pt-BR.md) | [Русский](README.ru.md) | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
@@ -24,7 +24,7 @@
 
 ## 测试状态
 
-截至 26.4 的数据包版本均已测试。26.4.1 的修正版数据包已作为测试版发布；尚未进行单独的游戏内测试。插件已在 Bukkit、Spigot、Paper 和 Folia 26.3 上测试。Fabric 模组已在 Minecraft 1.16.5（Java 17）、1.17.1、1.18.2、1.19.4、1.20.1、1.20.5、1.21、1.21.11、26.1、26.3 和 26.4 上测试。Minecraft 26.4.1 尚未进行单独的游戏内测试。需要 Fabric API。这些测试结果仅适用于 Fabric；其他加载器尚未测试。
+截至 26.4.1 的数据包版本均已测试。修正版数据包已作为 26.4 和 26.4.1 的稳定版发布。插件已在 Bukkit、Spigot、Paper 和 Folia 26.3 上测试。Fabric 模组已在 Minecraft 1.16.5（Java 17）、1.17.1、1.18.2、1.19.4、1.20.1、1.20.5、1.21、1.21.11、26.1、26.3、26.4 和 26.4.1 上测试。需要 Fabric API。这些测试结果仅适用于 Fabric；其他加载器尚未测试。
 
 ### 构建
 
