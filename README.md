@@ -14,7 +14,7 @@ Use only one implementation (datapack, mod, or plugin) for a given world/server 
 
 ## Datapacks
 
-Version-specific datapacks and source files are in [Datapacks](Datapacks). Each `Datapack-<version>` folder contains the pack files and a ZIP named `no_netherite_armor_and_weapons-Datapack-<version>.zip`.
+Version-specific datapacks and source files are in [Datapacks](Datapacks). Each `Datapack-<version>` folder contains the pack files and a ZIP named `DiamondSMP-Datapack-<version>.zip`.
 
 Choose the version range matching the Minecraft version, then place the ZIP—without extracting it—in the world's `datapacks` directory. Run `/reload` or restart the server. The repository contains versions from Minecraft 1.16 through 26.4.1, with version-appropriate `pack.mcmeta` files and recipe directory layouts.
 

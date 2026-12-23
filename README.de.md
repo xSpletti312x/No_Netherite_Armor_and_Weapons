@@ -14,7 +14,7 @@ Verwende pro Welt/Server nur eine Umsetzung (Datapack, Mod oder Plugin), damit s
 
 ## Datapacks
 
-Versionsspezifische Datapacks und Quelldateien liegen in [Datapacks](Datapacks). Jeder Ordner `Datapack-<version>` enthält die Pack-Dateien und eine ZIP-Datei namens `no_netherite_armor_and_weapons-Datapack-<version>.zip`.
+Versionsspezifische Datapacks und Quelldateien liegen in [Datapacks](Datapacks). Jeder Ordner `Datapack-<version>` enthält die Pack-Dateien und eine ZIP-Datei namens `DiamondSMP-Datapack-<version>.zip`.
 
 Wähle den passenden Versionsbereich für Minecraft und lege die ZIP-Datei **ohne Entpacken** in den `datapacks`-Ordner der Welt. Führe `/reload` aus oder starte den Server neu. Das Repository enthält Versionen von Minecraft 1.16 bis 26.4.1, mit passenden `pack.mcmeta`-Dateien und Rezept-Ordnerstrukturen.
 
