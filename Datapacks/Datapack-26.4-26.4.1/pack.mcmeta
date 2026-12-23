@@ -1,7 +1,1 @@
-{
-  "pack": {
-    "min_format": 129,
-    "max_format": 129,
-    "description": "Disables Netherite armor, axe, sword, and spear smithing recipes."
-  }
-}
+{"pack":{"min_format":129,"max_format":129,"description":"DiamondSMP testing: disables selected Netherite smithing recipes."}}
