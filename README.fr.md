@@ -24,7 +24,7 @@ Le code source du plugin se trouve dans [Plugin](Plugin). Il cible l’API Bukki
 
 ## État des tests
 
-Les datapacks jusqu’à 26.3 ont été testés ; 26.4–26.4.1 n’a pas encore été testé dans Minecraft. Le plugin a été testé sur Bukkit, Spigot, Paper et Folia 26.3. Le mod Fabric a été testé avec Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1 et 26.3. Fabric API est nécessaire. Ces tests concernent Fabric ; les autres loaders n’ont pas été testés.
+Les datapacks jusqu’à 26.4 ont été testés. Le datapack corrigé pour 26.4.1 est disponible en bêta ; un test distinct en jeu reste à effectuer. Le plugin a été testé sur Bukkit, Spigot, Paper et Folia 26.3. Le mod Fabric a été testé avec Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1, 26.3 et 26.4. Minecraft 26.4.1 n’a pas encore fait l’objet d’un test distinct en jeu. Fabric API est nécessaire. Ces tests concernent Fabric ; les autres loaders n’ont pas été testés.
 
 ### Compilation
 

@@ -36,9 +36,9 @@ The resulting JAR is created at `Plugin/target/No_Netherite_Armor_And_Weapons-1.
 
 ## Testing status
 
-Datapack versions through 26.3 have been tested; 26.4–26.4.1 has not yet been tested in Minecraft.
+Datapack versions through 26.4 have been tested. The corrected 26.4.1 datapack is available as a beta; a separate in-game test for 26.4.1 is still pending.
 
-The Fabric mod has been tested on Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1, and 26.3. Fabric API is required. Other mod-loader versions have not been tested.
+The Fabric mod has been tested on Minecraft 1.16.5 (Java 17), 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.5, 1.21, 1.21.11, 26.1, 26.3, and 26.4. Minecraft 26.4.1 has not been independently runtime-tested. Fabric API is required. Other mod-loader versions have not been tested.
 
 The plugin has been tested on Bukkit, Spigot, Paper, and Folia 26.3.
 
